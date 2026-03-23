@@ -1,0 +1,92 @@
+.container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 2px solid #FEE2E2;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  color: #EF4444;
+}
+
+.icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 12px;
+}
+
+.message {
+  font-size: 14px;
+  color: #475569;
+  margin: 0 0 20px;
+  line-height: 1.6;
+}
+
+.suggestion {
+  text-align: left;
+  background: #FEF3C7;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.suggestion h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #92400E;
+  margin: 0 0 12px;
+}
+
+.suggestion ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.suggestion li {
+  font-size: 13px;
+  color: #92400E;
+  margin-bottom: 6px;
+}
+
+.suggestion li:last-child {
+  margin-bottom: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.retryButton {
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: #2563EB;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.retryButton:hover {
+  background: #1D4ED8;
+}
